@@ -1,0 +1,17 @@
+{
+  "first name": "Tony",
+  "last name": "Stark",
+  "age": 40,
+  "is_human": true,
+  "super_power": [
+    {
+      "type":  "intelligence",
+      "ability":  1
+    }
+  ],
+  "address": {
+    "street":"123 Broadway",
+    "state": "NY"
+  },
+  "nothing": null
+}
